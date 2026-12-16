@@ -11,7 +11,7 @@ function run(box,html){box.innerHTML=html;var S=[].slice.call(box.querySelectorA
  if(box.getAttribute('data-ok'))return;box.setAttribute('data-ok','1');
  var lapa=box.getAttribute('data-lapa')||'sakums',lang=(box.getAttribute('lang')||'lv').toLowerCase()==='en'?'en':'lv';
  box.style.minHeight='60vh';box.innerHTML='<div style="padding:120px 20px;text-align:center;color:#8d96a5;font:15px Inter,system-ui,sans-serif">'+(lang==='en'?'Loading…':'Ielādē…')+'</div>';
- fetch(BASE+'lapas/'+lapa+'-'+(lapa==='statistika'?'lv':lang)+'.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(h){box.style.minHeight='';run(box,h)})
+ fetch(BASE+lapa+'-'+(lapa==='statistika'?'lv':lang)+'.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(h){box.style.minHeight='';run(box,h)})
   .catch(function(){box.innerHTML='<div style="padding:120px 20px;text-align:center;color:#8d96a5;font:15px Inter,system-ui,sans-serif">'+(lang==='en'?'Could not load. Please refresh the page.':'Neizdevās ielādēt. Pārlādē lapu.')+'</div>'});
 });
 })();
