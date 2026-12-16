@@ -626,6 +626,17 @@ a.rz-p1:hover,a.rz-pi:hover{transform:translateY(-2px);border-color:#3a4250}
 .rk-pwx[open] summary::after{transform:rotate(45deg)}
 .rk-pwxb{padding:0 16px 14px;color:var(--muted);font-size:14.5px;line-height:1.6}
 .rk-pwxb b{color:var(--text)}.rk-pwxb ul{margin:8px 0;padding-left:18px}.rk-pwxb li{margin:6px 0}.rk-pwxb p{margin:6px 0}
+/* arhīvs: lielākas kartītes, bilde redzamāka, atstarpe līdz kājenei */
+.rk-arc{gap:14px;margin-bottom:96px}
+.rk-ac{height:auto;aspect-ratio:3/2;border-radius:18px}
+.rk-ac img{opacity:.85;transition:opacity .25s,transform .4s}
+.rk-ac:hover img{opacity:1;transform:scale(1.04)}
+.rk-ac::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,14,.92) 0%,rgba(8,10,14,.45) 40%,transparent 70%);z-index:0}
+.rk-ac b,.rk-ac small{z-index:1}.rk-ac::after{z-index:1}
+.rk-ac b{font-size:54px;bottom:34px;left:18px}
+.rk-ac small{left:18px;bottom:13px;font-size:13.5px}
+.rk-ac::after{right:18px;bottom:12px;font-size:18px}
+@media(max-width:900px){.rk-arc{grid-template-columns:1fr 1fr}.rk-ac b{font-size:44px}}
 
 </style>
 <div class="rz" id="rzPage" data-ser="vk"><div class="rz-w" style="padding:120px 20px;text-align:center;color:#9aa3b2">Ielādē…</div></div>
