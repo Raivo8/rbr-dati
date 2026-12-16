@@ -645,10 +645,6 @@ a.rz-p1:hover,a.rz-pi:hover{transform:translateY(-2px);border-color:#3a4250}
 .rk-par>div{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .rk-par img{height:52px;width:auto;max-width:200px;object-fit:contain;opacity:.9;transition:opacity .2s}
 .rk-par a:hover img{opacity:1}
-/* nākamais posms nav zināms */
-.rk-nxt{display:flex;flex-direction:column;gap:6px;min-height:100%;justify-content:center;padding:28px}
-.rk-nxt b{font-size:44px;line-height:1;color:var(--text)}
-.rk-nxt span{color:var(--muted);font-size:14.5px;max-width:420px}
 /* sezonas noslēgums / apbalvošana */
 .rk-apb{display:grid;grid-template-columns:1.9fr 1fr;gap:14px}
 .rk-apb1{grid-template-columns:1fr}
@@ -677,19 +673,26 @@ a.rz-p1:hover,a.rz-pi:hover{transform:translateY(-2px);border-color:#3a4250}
 .rk-fbq{border-color:rgba(255,90,54,.45)}
 .rk-fbe{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(229,36,43,.14);font-size:19px}
 .rk-fbi b{display:block;font-size:15px;margin-bottom:2px}.rk-fbi small{display:block;color:var(--muted);font-size:14px;line-height:1.5}
-/* sarkanā LAF josla + 4rati */
-.rk-laf{border-radius:20px;overflow:hidden;border:1px solid var(--line)}
-.rk-lafr{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px;background:var(--accent);color:#fff}
-.rk-lafl{flex:none;background:#fff;border-radius:12px;padding:8px 12px;display:flex;align-items:center}
-.rk-lafl img{height:44px;width:auto;max-width:190px;object-fit:contain;display:block}
-.rk-laft{flex:1;min-width:170px}
-.rk-laft small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffd9d9}
-.rk-laft b{display:block;font-size:25px;line-height:1.05;margin-top:3px}
-.rk-4r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--panel)}
-.rk-4r small{color:var(--muted);font-size:13px}
-.rk-4r img{height:46px;width:auto;max-width:160px;object-fit:contain}
 /* lielāks Minirallija logo augšā */
 .rz[data-ser="mr"] .rz-cup27{height:72px;width:auto}
+
+/* nākamais posms nav zināms (MR) */
+.rk-nxt{display:flex;flex-direction:column;gap:6px;min-height:100%;justify-content:center;padding:28px}
+.rk-nxt b{font-size:44px;line-height:1;color:var(--text)}
+.rk-nxt span{color:var(--muted);font-size:14.5px;max-width:420px}
+/* Minirallijs: sadarbības partneri */
+.rk-pts{margin-top:10px}
+.rk-pts .rz-eyebrow{margin-bottom:10px}
+.rk-ptg{display:grid;grid-template-columns:1fr;gap:12px}
+.rk-pt{display:flex;flex-direction:row;align-items:stretch;border-radius:20px;overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.rk-pt:hover{border-color:#3a4250;transform:translateY(-3px)}
+.rk-ptl{flex:none;width:46%;height:118px;background:#eceef2;display:flex;align-items:center;justify-content:center;padding:14px 18px}
+.rk-ptl img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block}
+.rk-ptt{padding:14px 18px;display:flex;flex-direction:column;justify-content:center}
+.rk-ptt b{display:block;font-size:16px}.rk-ptt small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+@media(max-width:640px){.rk-ptl{height:100px}}
+.rk-ptl{overflow:hidden}
+.rk-pt:first-child .rk-ptl img{transform:scale(1.45)}
 
 </style>
 <div class="rz" id="rzPage" data-ser="mr"><div class="rz-w" style="padding:120px 20px;text-align:center;color:#9aa3b2">Ielādē…</div></div>
@@ -1021,6 +1024,7 @@ var TXM={h1:'Minirallijs',about:'Par Minirallija kausu',aboutH:'Virtuālā Minir
  p1:'Īsta Minirallija sajūta — tikai virtuāli. Jau trešo sezonu pēc kārtas <b>RBR.LV</b> kopā ar <b>LAF Standarta automobiļu komisiju</b> un <b>4rati.lv</b> rīko oficiālo Virtuālā Minirallija kausa izcīņu, kur trases, segums un laikapstākļi ir maksimāli pietuvināti reālajam čempionātam.',
  fb:[['📅','Pēc reālā kalendāra','Katrs posms notiek nedēļu pēc klātienes Minirallija posma, ar līdzīgu ātrumposmu konfigurāciju un apstākļiem.'],['🚗','Trīs klases','4WD, FWD un RWD. Startē tikai vecāka gada gājuma tehnika, tāpat kā īstajā Minirallijā.'],['🏆','Oficiāli atzīts','Sezonas noslēgumā Latvijas Automobiļu federācija svinīgi apbalvo ātrākos braucējus un komandas.'],['🔄','Norise 2027','Šogad iespējamas būtiskas izmaiņas sacensību norisē. Informācija sekos.',1]],
  imp:'<b>Svarīgi:</b> pirms starta obligāti iepazīsties ar nolikumu — tajā ir atļauto auto saraksts un sacensību kārtība.',
+ last:'Pēdējais posms',res:'Rezultāti →',calS:'Pilnais kalendārs tiks publicēts drīzumā.',
  lafE:'Oficiāli atzīta kausa izcīņa',lafH:'LAF apbalvo ātrākos braucējus un komandas',inf:'Informatīvais atbalstītājs',
  par:'Sadarbībā ar',fkC:'Minirallijs kopš ',clsP:'Trīs klases — 4WD, FWD un RWD.',
  nxt:'Nākamais posms',nxtS:'Jaunās sezonas posmu datumi tiks izziņoti drīzumā. Posmi notiek pēc reālā Minirallija kalendāra ar vienas nedēļas nobīdi.'};
@@ -1049,13 +1053,13 @@ window.RZ_RKHOME=function(D,el,ser){ser=ser||'vk';var MR=ser==='mr',X=MR?TXM:TX,
   [['📄',TX.rules+' '+y,T.rulesS,!!S.nolikums,'#rk-sezona'],['📅',TX.cal,T.calS+y,!!S.kalendars,'#rk-sezona'],['🚗',TX.cls,T.clsS,!!S.klases,'#rk-sezona']].concat(started||MR?[]:[['🛡️',T.teams,T.teamsS,!!S.komandu_pieteiksana,CFG.LINK.piet]]).map(function(x){return (x[3]?'<a class="rz-ec rz-ecok" href="'+x[4]+'">':'<div class="rz-ec">')+'<span class="rz-s rz-eci">'+x[0]+'</span><span class="rz-s rz-ect"><b>'+x[1]+'</b><small>'+x[2]+'</small></span>'+(x[3]?'<span class="rz-s rz-ecgo">→</span></a>':'<em class="rz-dzb"><i class="rz-s"></i>'+TX.soon+'</em></div>')}).join('')+'</div></div>'+
   '</div></div></div></header><main class="rz-w">';
  /* par kausu */
- h+='<section class="rz-sec rk-sec"><div class="rk-intro"><div><p class="rz-eyebrow">'+X.about+'</p><h2 class="rz-h rk-ih">'+X.aboutH+'</h2><p class="rk-p">'+X.p1+'</p>'+(MR?'<div class="rk-fb">'+X.fb.map(function(f){return '<div class="rk-fbi'+(f[3]?' rk-fbq':'')+'"><span class="rz-s rk-fbe">'+f[0]+'</span><span class="rz-s"><b>'+f[1]+'</b><small>'+f[2]+'</small></span></div>'}).join('')+'</div><p class="rk-imp">'+X.imp+'</p>':'<p class="rk-p">'+X.p2+'</p>')+(EN?'':'<a class="rz-btn rz-primary" href="'+CFG.LINK.piedal+'">'+TX.how+'</a>')+'</div><div class="rk-aside">'+(FKs?'<a class="rk-nums" href="'+CFG.LINK.stat+'"><span class="rz-s rk-ng">'+[FKs.posmi,FKs.brauceji,FKs.starti,FKs.km].map(function(v,i){return '<span class="rz-s rk-nc"><b class="rz-h">'+String(v).replace(/\B(?=(\d{3})+(?!\d))/g,EN?',':'\u00a0')+'</b><small>'+TX.fk[i]+'</small></span>'}).join('')+'</span><span class="rz-s rk-nf">'+(MR?X.fkC:TX.fkC)+FKs.kops+' · '+TX.fkU+'</span></a>':'')+(MR?'<div class="rk-laf"><a class="rk-lafr" href="'+PARTN[0][2]+'" target="_blank" rel="noopener"><span class="rz-s rk-lafl"><img src="'+PARTN[0][0]+'" alt="'+PARTN[0][1]+'" loading="lazy"></span><span class="rz-s rk-laft"><small>'+X.lafE+'</small><b class="rz-h">'+X.lafH+'</b></span></a><a class="rk-4r" href="'+PARTN[1][2]+'" target="_blank" rel="noopener"><small>'+X.inf+'</small><img src="'+PARTN[1][0]+'" alt="'+PARTN[1][1]+'" loading="lazy"></a></div>':'')+'</div></div></section>';
+ h+='<section class="rz-sec rk-sec"><div class="rk-intro"><div><p class="rz-eyebrow">'+X.about+'</p><h2 class="rz-h rk-ih">'+X.aboutH+'</h2><p class="rk-p">'+X.p1+'</p>'+(MR?'<div class="rk-fb">'+X.fb.map(function(f){return '<div class="rk-fbi'+(f[3]?' rk-fbq':'')+'"><span class="rz-s rk-fbe">'+f[0]+'</span><span class="rz-s"><b>'+f[1]+'</b><small>'+f[2]+'</small></span></div>'}).join('')+'</div><p class="rk-imp">'+X.imp+'</p>':'<p class="rk-p">'+X.p2+'</p>')+(EN?'':'<a class="rz-btn rz-primary" href="'+CFG.LINK.piedal+'">'+TX.how+'</a>')+'</div><div class="rk-aside">'+(FKs?'<a class="rk-nums" href="'+CFG.LINK.stat+'"><span class="rz-s rk-ng">'+[FKs.posmi,FKs.brauceji,FKs.starti,FKs.km].map(function(v,i){return '<span class="rz-s rk-nc"><b class="rz-h">'+String(v).replace(/\B(?=(\d{3})+(?!\d))/g,EN?',':'\u00a0')+'</b><small>'+TX.fk[i]+'</small></span>'}).join('')+'</span><span class="rz-s rk-nf">'+(MR?X.fkC:TX.fkC)+FKs.kops+' · '+TX.fkU+'</span></a>':'')+(MR?'<div class="rk-pts"><p class="rz-eyebrow">'+X.par+'</p><div class="rk-ptg">'+[[PARTN[0],'LAF Standarta automobiļu komisija','Oficiāls statuss un apbalvošana'],[PARTN[1],'4rati.lv','Informatīvais atbalstītājs']].map(function(x){return '<a class="rk-pt" href="'+x[0][2]+'" target="_blank" rel="noopener"><span class="rz-s rk-ptl"><img src="'+x[0][0]+'" alt="'+x[1]+'" loading="lazy"></span><span class="rz-s rk-ptt"><b>'+x[1]+'</b><small>'+x[2]+'</small></span></a>'}).join('')+'</div></div>':'')+'</div></div></section>';
  /* viss par sezonu */
  var KB=S.kalendars_baneris,LB=S.klases_baneris,KM=(D.komandas||[]).filter(function(k){return String(k.gads)===String(y)});
  var calList='<div class="rk-cal">'+P.map(function(x){return '<a class="rk-calr" href="#" data-go="posms" data-id="'+e(x.id)+'"><span class="rz-s rz-pcal"><small>'+H.mo(x._s)+'</small><b>'+H.dn(x._s)+'</b></span><span class="rz-s rk-ct"><b>'+e(H.nos(x))+'</b><small>'+H.dd(x._s)+' – '+H.dd(x._b)+H.yy(x._b)+'</small></span></a>'}).join('')+'</div>';
  h+=sec(EN?'Season '+y:'Sezona '+y,TX.all,'<div class="rk-info">'+
   card('📄',TX.rules+' '+y,S.nolikums?TX.rulesP:TX.rulesS,!!S.nolikums,'','<a class="rz-btn rz-primary" href="'+e(typeof S.nolikums=='string'?S.nolikums:'#')+'" target="_blank" rel="noopener">'+TX.read+'</a>')+
-  card('📅',TX.cal,S.kalendars?TX.calP:TX.calS,!!S.kalendars,(KB?'<a class="rk-kimg rz-zoomw" href="'+e(KB)+'"><img src="'+e(KB)+'" alt=""><span class="rz-s rz-zic">⤢</span></a>':'')+calList,'')+
+  card('📅',TX.cal,S.kalendars?TX.calP:(MR?X.calS:TX.calS),!!S.kalendars,(KB?'<a class="rk-kimg rz-zoomw" href="'+e(KB)+'"><img src="'+e(KB)+'" alt=""><span class="rz-s rz-zic">⤢</span></a>':'')+calList,'')+
   card('🚗',TX.cls,S.klases?(MR?X.clsP:TX.clsP):TX.clsS,!!S.klases,LB?'<a class="rk-kimg rz-zoomw" href="'+e(LB)+'"><img src="'+e(LB)+'" alt=""><span class="rz-s rz-zic">⤢</span></a>':'','')+
   (MR?'':card('🛡️',TX.tm,S.komandu_pieteiksana||KM.length?TX.tmP:TX.tmS,!!(S.komandu_pieteiksana||KM.length),KM.length?'<div class="rz-chips">'+KM.map(function(k){return '<span class="rz-s rz-chip">'+e(k.nosaukums)+'</span>'}).join('')+'</div>':'',(S.komandu_pieteiksana&&!started?'<a class="rz-btn rz-primary" href="'+CFG.LINK.piet+'">'+TX.tmA+'</a>':'')))+
   '</div>',null,'rk-sezona');
